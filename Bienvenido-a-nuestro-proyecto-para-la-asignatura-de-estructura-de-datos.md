@@ -12,4 +12,4 @@ Con este boton se podrá visualizar el comportamiento de los datos previamente s
 ![Modo arrays](https://raw.githubusercontent.com/aerubianoma/distance_correlation/master/otros_archivos/Modo_arrays.png  )     
 Con este boton el usuario podrá seleccionar si los calculos se llevaran a cabo almacenando los datos en arreglos.  
 ![Modo listas](https://raw.githubusercontent.com/aerubianoma/distance_correlation/master/otros_archivos/Modo_listas.png )      
-Con este boton el usuario podrá seleccionar si los calculos se llevaran a cabo almacenando los datos en arreglos.  
+Con este boton el usuario podrá seleccionar si los calculos se llevaran a cabo almacenando los datos en listas enlazadas.  
