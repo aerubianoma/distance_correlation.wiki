@@ -1,4 +1,5 @@
 Welcome to the distance_correlation wiki!  
+La finalidad de esta wiki es que el usuario conozca todos los funcionamientos de nuestro software.  
 A continuación se introduciran las imagenes de los botones de nuestra GUI con su respectivo funcionamiento:  
 ![Insertar](https://raw.githubusercontent.com/aerubianoma/distance_correlation/master/otros_archivos/Insertar.png)    
 Con este boton el usuario puede ingresar su base de datos desde el directorio en donde esté guardado.      
